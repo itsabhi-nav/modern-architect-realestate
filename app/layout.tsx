@@ -17,14 +17,26 @@ export const metadata: Metadata = {
   title: { default: "Modern Architects | Architecture, interiors and construction in Bareilly", template: "%s | Modern Architects" },
   description:
     "Modern Architects is a Bareilly studio for architecture, interior design, construction and building materials. Start a project brief online.",
+  applicationName: "Modern Architects",
+  keywords: ["architect in Bareilly", "interior designer in Bareilly", "home construction Bareilly", "Modern Architects"],
+  category: "architecture",
+  alternates: { canonical: "/" },
+  manifest: "/manifest.webmanifest",
   openGraph: {
     title: "Modern Architects | Architecture in Bareilly",
     description: "Architecture, interiors, construction and materials from one studio in Bareilly, Uttar Pradesh.",
+    siteName: "Modern Architects",
+    url: "/",
     type: "website",
     locale: "en_IN",
-    images: [{ url: "/images/indian-home.jpg", width: 1920, height: 1280, alt: "Contemporary residence in India" }],
+    images: [{ url: "/opengraph-image", width: 1200, height: 630, alt: "Modern Architects — architecture, interiors and construction in Bareilly" }],
   },
-  twitter: { card: "summary_large_image" },
+  twitter: {
+    card: "summary_large_image",
+    title: "Modern Architects | Architecture in Bareilly",
+    description: "Architecture, interiors, construction and materials from one studio in Bareilly, Uttar Pradesh.",
+    images: ["/twitter-image"],
+  },
 };
 
 export const viewport: Viewport = { themeColor: "#161616", colorScheme: "dark light" };
@@ -44,6 +56,11 @@ const schema = {
   },
   areaServed: "Bareilly",
   hasMap: site.mapsUrl,
+  aggregateRating: {
+    "@type": "AggregateRating",
+    ratingValue: site.rating.value,
+    reviewCount: site.rating.count,
+  },
 };
 
 export default function RootLayout({ children }: Readonly<{ children: React.ReactNode }>) {
