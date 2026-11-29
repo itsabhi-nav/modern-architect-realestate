@@ -1880,6 +1880,8 @@ body { background: var(--bone); color: var(--ink); font-size: 1rem; }
 .floating-actions a, .floating-actions button { display: grid; width: 46px; height: 46px; place-items: center; border: 1px solid var(--rule-ink); border-radius: 50%; background: var(--ink); color: var(--bone); box-shadow: 0 10px 26px color-mix(in srgb, var(--ink) 34%, transparent); }
 .floating-actions a { align-self: end; background: var(--signal); color: var(--signal-ink); }
 .floating-actions svg { width: 20px; height: 20px; fill: currentColor; }
+.floating-actions .floating-whatsapp-icon { width: 23px; height: 23px; fill: none; }
+.floating-actions .floating-whatsapp-icon path:last-child { fill: currentColor; }
 .floating-top svg { fill: none; transform: rotate(-45deg); }
 .floating-actions a:hover, .floating-actions button:hover { background: var(--bone); color: var(--ink); border-color: var(--bone); }
 
